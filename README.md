@@ -1,4 +1,4 @@
-# Projeto Shape 1.1
+# Projeto Shape 1.2
 
 Aplicativo web instalável (PWA) para uso pessoal no iPhone.
 
