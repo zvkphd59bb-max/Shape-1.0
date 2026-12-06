@@ -1,0 +1,273 @@
+{
+  "workouts": {
+    "A": {
+      "title": "Superiores — peitoral e costas",
+      "items": [
+        [
+          "Supino reto com halteres",
+          3,
+          "6–10",
+          150
+        ],
+        [
+          "Remada baixa neutra",
+          3,
+          "8–10",
+          120
+        ],
+        [
+          "Supino inclinado máquina",
+          3,
+          "8–12",
+          120
+        ],
+        [
+          "Puxada alta pronada",
+          3,
+          "8–12",
+          120
+        ],
+        [
+          "Elevação lateral com halteres",
+          2,
+          "10–15",
+          75
+        ],
+        [
+          "Tríceps na polia",
+          2,
+          "10–12",
+          75
+        ],
+        [
+          "Rosca direta na barra W",
+          2,
+          "8–12",
+          75
+        ]
+      ]
+    },
+    "B": {
+      "title": "Inferiores completos",
+      "items": [
+        [
+          "Agachamento hack",
+          3,
+          "6–10",
+          150
+        ],
+        [
+          "Stiff com halteres",
+          3,
+          "8–10",
+          150
+        ],
+        [
+          "Leg press 45°",
+          3,
+          "10–12",
+          120
+        ],
+        [
+          "Mesa flexora",
+          3,
+          "8–12",
+          90
+        ],
+        [
+          "Cadeira extensora",
+          2,
+          "10–12",
+          90
+        ],
+        [
+          "Cadeira adutora",
+          2,
+          "10–15",
+          75
+        ],
+        [
+          "Panturrilha em pé na máquina",
+          3,
+          "10–15",
+          90
+        ]
+      ]
+    },
+    "C": {
+      "title": "Superiores — costas, ombros e braços",
+      "items": [
+        [
+          "Puxada alta neutra",
+          3,
+          "8–12",
+          120
+        ],
+        [
+          "Desenvolvimento máquina",
+          3,
+          "8–10",
+          120
+        ],
+        [
+          "Remada com apoio peitoral",
+          3,
+          "8–12",
+          120
+        ],
+        [
+          "Supino máquina",
+          2,
+          "8–12",
+          120
+        ],
+        [
+          "Elevação lateral na polia",
+          2,
+          "10–15",
+          75
+        ],
+        [
+          "Voador inverso",
+          2,
+          "10–15",
+          75
+        ],
+        [
+          "Rosca alternada",
+          2,
+          "8–12",
+          75
+        ],
+        [
+          "Tríceps corda",
+          2,
+          "10–12",
+          75
+        ]
+      ]
+    }
+  },
+  "meals": [
+    {
+      "time": "06:30",
+      "name": "Café da manhã",
+      "options": [
+        {
+          "name": "Opção principal",
+          "detail": "1 fruta (escolha uma): banana 100 g; mamão 230 g; maçã 175 g; caqui 135 g; pêssego 225 g; morango 280 g; ameixa 200 g; uva 135 g; kiwi 145 g; laranja 185 g; pera 160 g; manga 142 g; melão 350 g ou abacaxi 185 g. + aveia em flocos OU flocos de milho sem açúcar 35 g + iogurte Molico triplo zero OU natural desnatado 150 g + whey concentrado 30 g. Pode trocar o iogurte por leite desnatado e fazer shake."
+        },
+        {
+          "name": "Substituição 1 — Panqueca de banana",
+          "detail": "3 claras + banana 80 g + farinha de aveia 25 g + fermento 3 g. Cobertura: whey 20 g misturado com doce de leite 25 g OU geleia 30 g OU leite condensado 25 g OU mel 27 g."
+        },
+        {
+          "name": "Substituição 2 — Fruta, pão e ovos",
+          "detail": "1 fruta (banana 60 g; uva 80 g; pera 100 g; pêssego 105 g; maçã 105 g; ameixa 120 g; abacaxi 115 g; melão 200 g; manga 85 g; mamão 150 g; laranja 120 g ou morango 170 g) + pão de forma 2 fatias + muçarela 1,5 fatia + 3 claras + 1 ovo. Pode trocar as claras por whey 20 g; pão francês pode substituir as 2 fatias."
+        }
+      ]
+    },
+    {
+      "time": "10:00",
+      "name": "Lanche da manhã",
+      "options": [
+        {
+          "name": "Opção principal — Fruta",
+          "detail": "1 fruta na quantidade do plano: banana 100 g; mamão 230 g; maçã 175 g; caqui 135 g; pêssego 225 g; morango 280 g; ameixa 200 g; uva 135 g; kiwi 145 g; laranja 185 g; pera 160 g; manga 142 g; melão 350 g ou abacaxi 185 g. Se não tiver fome, pode desconsiderar."
+        },
+        {
+          "name": "Substituição 1 — Bolacha Maria",
+          "detail": "4 unidades."
+        }
+      ]
+    },
+    {
+      "time": "12:00",
+      "name": "Almoço",
+      "options": [
+        {
+          "name": "Refeição principal",
+          "detail": "Escolha 1 carboidrato: arroz branco cozido 180 g; batata inglesa cozida 435 g; macarrão integral cozido 180 g; batata inglesa assada 250 g; mandioca cozida 180 g; macarrão cozido 142 g ou polenta 355 g. Escolha 1 proteína: frango grelhado 220 g; patinho grelhado 200 g ou filé mignon suíno 225 g. Acrescentar no mínimo 150 g de legumes e folhas verdes à vontade. Feijão ou lentilha 100 g quando tiver. Coca-Cola Zero opcional."
+        }
+      ]
+    },
+    {
+      "time": "15:00",
+      "name": "Lanche 2",
+      "options": [
+        {
+          "name": "Opção principal — Sanduíche",
+          "detail": "Pão de forma 2 fatias + muçarela 1 fatia + frango desfiado 70 g OU carne moída magra refogada 56,7 g. Pode adicionar tomate, folhas e 1 colher de sopa de ketchup zero."
+        },
+        {
+          "name": "Substituição 1 — Panqueca de banana",
+          "detail": "Banana 50 g + aveia 25 g + 1 ovo + 2 claras + doce de leite 15 g. Canela/adoçante opcionais; fermento 5 g opcional."
+        },
+        {
+          "name": "Substituição 2 — Tigela de whey e fruta",
+          "detail": "Whey 30 g + iogurte Molico triplo zero OU natural desnatado 150 g + 1 fruta: mamão 350 g; banana 125 g; maçã 215 g; abacaxi 225 g; pera 190 g; uva Itália 155 g ou figo 150 g + chia 5 g."
+        },
+        {
+          "name": "Substituição 3 — Crepioca com queijo",
+          "detail": "2 ovos + 2 claras + tapioca 15 g + muçarela 1 fatia (13,5 g) + requeijão light 15 g."
+        },
+        {
+          "name": "Substituição 4 — Barra proteica",
+          "detail": "1 barra BOLD 60 g + 1 banana média."
+        },
+        {
+          "name": "Substituição 5 — Bolacha e whey",
+          "detail": "7 bolachas Maria + whey 30 g com água. O plano permite trocar o whey por 1 Yopro."
+        }
+      ]
+    },
+    {
+      "time": "18:00",
+      "name": "Lanche",
+      "options": [
+        {
+          "name": "Opção principal",
+          "detail": "Pão de forma 1 fatia + doce de leite 30 g."
+        },
+        {
+          "name": "Substituição 1 — Fruta (dias sem treino)",
+          "detail": "Escolha 1: banana 100 g; amora 200 g; ameixa 200 g; abacaxi 185 g; maçã 175 g; melão 350 g; pera 160 g; pêssego 225 g; kiwi 145 g; uva 135 g; laranja 185 g; mamão 230 g; framboesa 185 g; mirtilo 155 g; manga 142 g; caqui 135 g; morango 280 g; bergamota 170 g ou abacate 55 g. O plano indica esta opção para dias off de treino."
+        }
+      ]
+    },
+    {
+      "time": "20:00",
+      "name": "Jantar",
+      "options": [
+        {
+          "name": "Opção principal",
+          "detail": "Escolha 1 proteína: frango grelhado 250 g; patinho grelhado 235 g ou filé mignon suíno 225 g. Escolha 1 carboidrato: arroz branco cozido 100 g; batata-doce assada 135 g; macarrão cozido 80 g; macarrão integral cozido 100 g; batata inglesa assada 140 g; batata inglesa cozida 220 g; batata-doce cozida 210 g ou mandioca cozida 100 g. Azeite 10 g + no mínimo 200 g de legumes variados e folhas à vontade."
+        },
+        {
+          "name": "Substituição 1 — Hambúrguer caseiro (quarta-feira)",
+          "detail": "Patinho grelhado 200 g + pão cervejinha 1 unidade + maionese light 25 g + muçarela 1 fatia. Molho zero, tomate, cebola e alface opcionais."
+        },
+        {
+          "name": "Substituição 2 — Crepioca recheada",
+          "detail": "Tapioca 30 g + 3 claras + 3 ovos + requeijão light 30 g + muçarela 1 fatia (13,5 g) + frango desfiado 120 g OU patinho grelhado 100 g."
+        },
+        {
+          "name": "Substituição 3 — Shake",
+          "detail": "Aveia 50 g + iogurte Molico triplo zero/similar zero OU leite desnatado OU leite de soja 200 g + whey 60 g + banana 100 g + chia 10 g."
+        },
+        {
+          "name": "Substituição 4 — Pastel de forno/air fryer",
+          "detail": "Massa de pastel grande 2 unidades + carne moída refogada 150 g + muçarela 2 fatias. Sem adicionar azeite."
+        },
+        {
+          "name": "Substituição 5 — Rap10",
+          "detail": "Rap10 integral 2 unidades + frango desfiado 180 g + muçarela 2 fatias + tomate."
+        },
+        {
+          "name": "Substituição 6 — Pão com ovos e vitamina",
+          "detail": "Pão francês 1 unidade + 2 ovos + 4 claras + whey 45 g + leite semidesnatado 180 g + mamão 150 g."
+        }
+      ]
+    }
+  ]
+}
